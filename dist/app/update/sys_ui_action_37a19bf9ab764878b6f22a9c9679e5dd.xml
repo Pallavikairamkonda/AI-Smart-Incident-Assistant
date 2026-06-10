@@ -1,0 +1,55 @@
+<?xml version="1.0"?>
+<record_update table="sys_ui_action">
+  <sys_ui_action action="INSERT_OR_UPDATE">
+    <sys_id>37a19bf9ab764878b6f22a9c9679e5dd</sys_id>
+    <sys_scope display_value="x_1921274_ai_sma_0">04391c35c3dd0fd0ae8a5242b40131ab</sys_scope>
+    <sys_update_name>sys_ui_action_37a19bf9ab764878b6f22a9c9679e5dd</sys_update_name>
+    <action_name>asia_reject_decision</action_name>
+    <active>true</active>
+    <client/>
+    <client_script_v2/>
+    <comments/>
+    <condition/>
+    <form_action>true</form_action>
+    <form_button>true</form_button>
+    <form_button_v2>false</form_button_v2>
+    <form_context_menu>false</form_context_menu>
+    <form_link>false</form_link>
+    <form_menu_button_v2>false</form_menu_button_v2>
+    <form_style/>
+    <format_for_configurable_workspace>false</format_for_configurable_workspace>
+    <hint/>
+    <isolate_script>false</isolate_script>
+    <list_action>false</list_action>
+    <list_banner_button>false</list_banner_button>
+    <list_button>false</list_button>
+    <list_choice>false</list_choice>
+    <list_context_menu>false</list_context_menu>
+    <list_link>false</list_link>
+    <list_save_with_form_button>false</list_save_with_form_button>
+    <list_style/>
+    <messages/>
+    <name>ASIA Reject AI Decision</name>
+    <onclick/>
+    <order>100</order>
+    <script><![CDATA[
+(function() {
+  var decision = new GlideRecord('x_1921274_ai_sma_0_ai_decision');
+  if (decision.get(current.getUniqueValue())) {
+    decision.setValue('approval_status', 'rejected');
+    decision.setValue('applied', false);
+    decision.update();
+    gs.addInfoMessage('AI Decision rejected.');
+  }
+})();
+  ]]></script>
+    <show_insert>true</show_insert>
+    <show_multiple_update>false</show_multiple_update>
+    <show_query>false</show_query>
+    <show_update>true</show_update>
+    <sys_overrides/>
+    <table>x_1921274_ai_sma_0_ai_decision</table>
+    <ui11_compatible>false</ui11_compatible>
+    <ui16_compatible>false</ui16_compatible>
+  </sys_ui_action>
+</record_update>

@@ -1,0 +1,10 @@
+<?xml version="1.0"?>
+<record_update table="sys_security_acl_role">
+  <sys_security_acl_role action="INSERT_OR_UPDATE">
+    <sys_id>a21cf6d4b1c04ea7931d0141c6327dc9</sys_id>
+    <sys_scope display_value="x_1921274_ai_sma_0">04391c35c3dd0fd0ae8a5242b40131ab</sys_scope>
+    <sys_update_name>sys_security_acl_role_a21cf6d4b1c04ea7931d0141c6327dc9</sys_update_name>
+    <sys_security_acl>793960a011e94089bf369685b90b4679</sys_security_acl>
+    <sys_user_role name="itil">d9f6da7310044985a8240517f6e4d168</sys_user_role>
+  </sys_security_acl_role>
+</record_update>

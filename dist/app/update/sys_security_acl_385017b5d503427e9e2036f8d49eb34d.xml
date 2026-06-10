@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<record_update table="sys_security_acl">
+  <sys_security_acl action="INSERT_OR_UPDATE">
+    <sys_id>385017b5d503427e9e2036f8d49eb34d</sys_id>
+    <sys_scope display_value="x_1921274_ai_sma_0">04391c35c3dd0fd0ae8a5242b40131ab</sys_scope>
+    <sys_update_name>sys_security_acl_385017b5d503427e9e2036f8d49eb34d</sys_update_name>
+    <active>true</active>
+    <admin_overrides>true</admin_overrides>
+    <advanced>false</advanced>
+    <applies_to/>
+    <condition/>
+    <decision_type>allow</decision_type>
+    <description/>
+    <local_or_existing>Local</local_or_existing>
+    <name>x_1921274_ai_sma_0_postmortem</name>
+    <operation>create</operation>
+    <script/>
+    <security_attribute/>
+    <type>record</type>
+  </sys_security_acl>
+</record_update>

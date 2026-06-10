@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<record_update table="sys_db_object">
+  <sys_db_object action="INSERT_OR_UPDATE">
+    <sys_id>00755df2a25b4bb685638586d2958a9d</sys_id>
+    <sys_scope display_value="x_1921274_ai_sma_0">04391c35c3dd0fd0ae8a5242b40131ab</sys_scope>
+    <sys_update_name>sys_db_object_00755df2a25b4bb685638586d2958a9d</sys_update_name>
+    <access>public</access>
+    <actions_access>false</actions_access>
+    <alter_access>false</alter_access>
+    <caller_access/>
+    <client_scripts_access>false</client_scripts_access>
+    <create_access>false</create_access>
+    <create_access_controls>true</create_access_controls>
+    <delete_access>false</delete_access>
+    <is_extendable>false</is_extendable>
+    <label>ASIA Agent Profile</label>
+    <live_feed_enabled>false</live_feed_enabled>
+    <name>x_1921274_ai_sma_0_agent_profile</name>
+    <number_ref/>
+    <read_access>true</read_access>
+    <scriptable_table>false</scriptable_table>
+    <super_class/>
+    <update_access>false</update_access>
+    <user_role/>
+    <ws_access>false</ws_access>
+  </sys_db_object>
+</record_update>

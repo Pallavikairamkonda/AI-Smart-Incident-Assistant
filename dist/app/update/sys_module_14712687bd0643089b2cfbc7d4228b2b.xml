@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<record_update table="sys_module">
+  <sys_module action="INSERT_OR_UPDATE">
+    <sys_id>14712687bd0643089b2cfbc7d4228b2b</sys_id>
+    <sys_scope display_value="x_1921274_ai_sma_0">04391c35c3dd0fd0ae8a5242b40131ab</sys_scope>
+    <sys_update_name>sys_module_14712687bd0643089b2cfbc7d4228b2b</sys_update_name>
+    <content><![CDATA[{
+  "name": "ai-smart-incident-assistant",
+  "version": "1.0.0",
+  "description": "AI Smart Incident Assistant (ASIA) for ServiceNow",
+  "license": "MIT",
+  "dependencies": {
+    "@servicenow/sdk": "4.7.1"
+  }
+}]]></content>
+    <external_source>false</external_source>
+    <path>x_1921274_ai_sma_0/ai-smart-incident-assistant/1.0.0/package.json</path>
+    <sys_name>x_1921274_ai_sma_0/ai-smart-incident-assistant/1.0.0/package.json</sys_name>
+  </sys_module>
+</record_update>

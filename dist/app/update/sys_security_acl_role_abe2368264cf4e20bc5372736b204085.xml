@@ -1,0 +1,10 @@
+<?xml version="1.0"?>
+<record_update table="sys_security_acl_role">
+  <sys_security_acl_role action="INSERT_OR_UPDATE">
+    <sys_id>abe2368264cf4e20bc5372736b204085</sys_id>
+    <sys_scope display_value="x_1921274_ai_sma_0">04391c35c3dd0fd0ae8a5242b40131ab</sys_scope>
+    <sys_update_name>sys_security_acl_role_abe2368264cf4e20bc5372736b204085</sys_update_name>
+    <sys_security_acl>ca7f78074d50422a9ed3a8e5798dcd20</sys_security_acl>
+    <sys_user_role name="x_1921274_ai_sma_0.admin">5e37f92c14c141279c463b381091b1e8</sys_user_role>
+  </sys_security_acl_role>
+</record_update>

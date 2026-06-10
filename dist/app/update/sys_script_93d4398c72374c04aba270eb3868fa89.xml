@@ -1,0 +1,48 @@
+<?xml version="1.0"?>
+<record_update table="sys_script">
+  <sys_script action="INSERT_OR_UPDATE">
+    <sys_id>93d4398c72374c04aba270eb3868fa89</sys_id>
+    <sys_scope display_value="x_1921274_ai_sma_0">04391c35c3dd0fd0ae8a5242b40131ab</sys_scope>
+    <sys_update_name>sys_script_93d4398c72374c04aba270eb3868fa89</sys_update_name>
+    <abort_action>false</abort_action>
+    <access>package_private</access>
+    <action_delete>false</action_delete>
+    <action_insert>true</action_insert>
+    <action_query>false</action_query>
+    <action_update>false</action_update>
+    <active>true</active>
+    <add_message>false</add_message>
+    <advanced>true</advanced>
+    <change_fields>false</change_fields>
+    <client_callable>false</client_callable>
+    <collection>incident</collection>
+    <condition/>
+    <description/>
+    <execute_function>false</execute_function>
+    <filter_condition/>
+    <is_rest>false</is_rest>
+    <message/>
+    <name>ASIA - Process New Incident</name>
+    <order>100</order>
+    <priority>100</priority>
+    <rest_method/>
+    <rest_method_text/>
+    <rest_service/>
+    <rest_service_text/>
+    <rest_variables/>
+    <role_conditions/>
+    <script><![CDATA[
+(function executeRule(current, previous) {
+  try {
+    var orchestrator = new ASIAOrchestrator();
+    orchestrator.processIncident(current.getUniqueValue());
+  } catch(e) {
+    gs.error('ASIA business rule error: ' + e.message);
+  }
+})(current, previous);
+  ]]></script>
+    <sys_policy/>
+    <template/>
+    <when>after</when>
+  </sys_script>
+</record_update>

@@ -1,0 +1,84 @@
+<?xml version="1.0"?>
+<record_update table="sys_script_include">
+  <sys_script_include action="INSERT_OR_UPDATE">
+    <sys_id>071427cf21404716a573c51ae21346d4</sys_id>
+    <sys_scope display_value="x_1921274_ai_sma_0">04391c35c3dd0fd0ae8a5242b40131ab</sys_scope>
+    <sys_update_name>sys_script_include_071427cf21404716a573c51ae21346d4</sys_update_name>
+    <access>package_private</access>
+    <active>true</active>
+    <api_name>x_1921274_ai_sma_0.ASIACommsEngine</api_name>
+    <caller_access/>
+    <client_callable>false</client_callable>
+    <description/>
+    <mobile_callable>false</mobile_callable>
+    <name>ASIACommsEngine</name>
+    <sandbox_callable>false</sandbox_callable>
+    <script><![CDATA[
+var ASIACommsEngine = Class.create();
+ASIACommsEngine.prototype = {
+  initialize: function() {},
+
+  draftStakeholderUpdate: function(incidentSysId, description, category, slaRisk) {
+    try {
+      var inc = new GlideRecord('incident');
+      if (!inc.get(incidentSysId)) return;
+
+      var incNumber = inc.getValue('number');
+      var priority = inc.getValue('priority');
+      var priorityLabel = this._priorityLabel(priority);
+
+      var subject = '[' + priorityLabel + '] Incident ' + incNumber + ' - ' + (description || 'Service Issue').substring(0, 60);
+
+      var body = 'Dear Stakeholders,
+
+';
+      body += 'This is an automated status notification for Incident ' + incNumber + '.
+
+';
+      body += 'Summary: ' + (description || 'Service disruption reported') + '
+';
+      body += 'Category: ' + category + '
+';
+      body += 'Priority: ' + priorityLabel + '
+';
+      body += 'SLA Breach Risk: ' + slaRisk + '%
+
+';
+
+      if (slaRisk > 70) {
+        body += 'ATTENTION: This incident has a HIGH risk of SLA breach. Escalation may be required.
+
+';
+      }
+
+      body += 'Our team is actively investigating. We will provide updates every 30 minutes until resolution.
+
+';
+      body += 'Regards,
+IT Service Desk (ASIA Automated Notification)';
+
+      var comms = new GlideRecord('x_1921274_ai_sma_0_comms_log');
+      comms.newRecord();
+      comms.setValue('incident', incidentSysId);
+      comms.setValue('comm_type', 'stakeholder_email');
+      comms.setValue('recipient', 'stakeholders');
+      comms.setValue('subject', subject);
+      comms.setValue('body', body);
+      comms.setValue('send_status', 'draft');
+      comms.setValue('ai_generated', true);
+      comms.insert();
+    } catch(e) {
+      gs.error('ASIACommsEngine error: ' + e.message);
+    }
+  },
+
+  _priorityLabel: function(p) {
+    var labels = { '1': 'P1-Critical', '2': 'P2-High', '3': 'P3-Medium', '4': 'P4-Low', '5': 'P5-Planning' };
+    return labels[p] || 'P3-Medium';
+  },
+
+  type: 'ASIACommsEngine'
+};
+  ]]></script>
+  </sys_script_include>
+</record_update>

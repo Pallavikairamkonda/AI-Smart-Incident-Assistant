@@ -1,0 +1,9 @@
+{
+  "name": "ai-smart-incident-assistant",
+  "version": "1.0.0",
+  "description": "AI Smart Incident Assistant (ASIA) for ServiceNow",
+  "license": "MIT",
+  "dependencies": {
+    "@servicenow/sdk": "4.7.1"
+  }
+}
